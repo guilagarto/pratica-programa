@@ -16,7 +16,7 @@ $areas = $pdo->query("SELECT DISTINCT area FROM eventos ORDER BY area ASC")->fet
 include 'includes/header.php';
 ?>
 
-<!-- Barra de Busca com Filtros (envia os dados via GET para eventos.php) -->
+<!-- Barra de Busca com Filtros (envia os dados via GET para eventos.php) 
 <section class="filter-box">
     <h2>Encontre Eventos Acadêmicos</h2>
     <form action="eventos.php" method="GET" class="filter-form">
@@ -50,6 +50,8 @@ include 'includes/header.php';
         </div>
     </form>
 </section>
+
+-->
 
 <!-- Seção: Eventos em Destaque -->
 <section>

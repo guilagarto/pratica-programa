@@ -61,7 +61,7 @@ include 'includes/header.php';
 
 <h1>Catálogo de Eventos Acadêmicos</h1>
 
-<!-- Barra de Filtragem Avançada -->
+<!-- Barra de Filtragem Avançada 
 <section class="filter-box">
     <form action="eventos.php" method="GET" class="filter-form">
         <div class="form-group">
@@ -104,6 +104,7 @@ include 'includes/header.php';
         </div>
     </form>
 </section>
+-->
 
 <!-- Contador de Resultados -->
 <p style="margin-bottom: 20px; color: #64748b;">

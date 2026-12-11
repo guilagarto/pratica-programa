@@ -34,7 +34,7 @@ include 'includes/header.php';
 
 <h1>Portal de Notícias e Avisos Acadêmicos</h1>
 
-<!-- Barra de Busca de Notícias -->
+<!-- Barra de Busca de Notícias 
 <section class="filter-box">
     <form action="noticias.php" method="GET" class="filter-form">
         <div class="form-group" style="grid-column: span 2;">
@@ -50,6 +50,8 @@ include 'includes/header.php';
         </div>
     </form>
 </section>
+
+-->
 
 <!-- Lista de Notícias -->
 <?php if (count($noticias) > 0): ?>
